@@ -1,0 +1,43 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.no-webp .inicio{
+    background-image: url('/build/img/header.jpg');
+}
+
+.webp .inicio{
+    background-image: url('/build/img/header.webp');
+}
+
+.header{
+    background: v.$grisOscuro;
+    padding: 1rem 0 3rem 0;
+
+    &.inicio{
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center center;
+        @include m.tablet{
+            min-height: 70rem;
+        }
+
+        .contenido-header{
+            @include m.tablet{
+                min-height: 70rem;
+            }
+        }
+    }
+}
+
+.contenido-header{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+    h1{
+        color: v.$blanco;
+        font-weight: v.$bold;
+        max-width: 60rem;
+        text-align: left;
+    }
+}

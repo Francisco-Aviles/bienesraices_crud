@@ -1,0 +1,64 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+@use 'base/utilidades' as u;
+@use 'sass:color'; 
+
+.contenedor-anuncios{
+    @include m.tablet{
+        @include m.grid(3, 2rem);
+    }
+}
+
+.anuncio{
+    background-color: color.adjust(v.$gris, $lightness: 5%);
+    border: 1px solid color.adjust(v.$gris, $lightness: 10%);
+}
+
+.contenido-anuncio{
+    padding: 2rem;
+    
+    h3, p{
+        margin: 0;
+    }
+}
+
+.precio{
+    color: v.$verde;
+    font-weight: v.$bold;
+    font-size: 3rem;
+}
+
+.iconos-caracteristicas{
+    list-style: none;
+    margin: 1.5rem 0 0 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .2rem;
+
+    li{
+        flex: 1;
+        display: flex;
+        justify-content: center;
+
+        img{
+            flex: 0 0 3rem;
+            margin-right: 1rem;
+        }
+
+        p{
+            font-weight: v.$black;
+        }
+    }
+}
+
+.imagen-anuncio{
+    img,
+    picture{
+        height: 100%;
+    }
+}
+// .alinear-derecha{
+//     @include u.alinear-derecha;
+// }

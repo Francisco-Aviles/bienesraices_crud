@@ -1,0 +1,101 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.derecha{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    @include m.tablet{
+        align-items: flex-end;
+    }
+
+    .dar-mode-boton{
+        width: 4rem;
+        fill: v.$blanco;
+        margin: 2rem 0;
+        filter: invert(100%);
+        cursor: pointer;
+
+        @include m.tablet{
+            margin-top: 0;
+        }
+    }
+}
+
+.barra{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 3rem;
+    @include m.tablet{
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+    }
+}
+
+.navegacion{
+    // display: flex;
+    // flex-direction: column;
+    // gap: 1rem;
+
+    // @include m.tablet{
+    //     flex-direction: row;
+    //     gap: 2rem;
+    // }
+    // opacity: 0;
+    // visibility: hidden;
+    // transition: visibility .3s ease-in-out, opacity .5s linear;
+    // Estado oculto
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-out, opacity 0.3s ease-out;
+
+
+    &.mostrar{
+        max-height: 300px; // ajusta según el alto real de tu menú
+        opacity: 1;
+    }
+
+    @include m.tablet{
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        // width: auto;
+        // height: auto;
+        // overflow: auto;
+        // opacity: 1;
+        // visibility: visible;
+        max-height: none;
+        opacity: 1;
+        overflow: visible;
+    }
+
+    a{
+        color: v.$blanco;
+        text-decoration: none;
+        font-size: 2.2rem;
+        display: block;
+        text-align: center;
+
+        &:hover{
+            color: v.$verde;
+        }
+    }
+}
+
+.barra-mobile{
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mobile-menu{
+    width: 5rem;
+    @include m.tablet{
+        display: none;
+    }
+}

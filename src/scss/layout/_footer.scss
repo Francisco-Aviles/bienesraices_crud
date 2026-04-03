@@ -1,0 +1,23 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.footer{
+    padding: calc(v.$separacion / 2) 0;
+    background-color: v.$grisOscuro;
+    margin-bottom: 0;
+
+    .navegacion{
+        max-height: none;
+        opacity: 1;
+        overflow: visible;
+    }
+
+    .contenedor-footer{
+        padding-top:  calc(v.$separacion / 2);
+    }
+
+    .copyright{
+        color: v.$blanco;
+        text-align: center;
+    }
+}

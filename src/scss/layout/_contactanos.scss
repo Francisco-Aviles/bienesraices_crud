@@ -1,0 +1,29 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.no-webp .seccion-contactanos{
+    background-image: url('/build/img/encuentra.jpg');
+}
+
+.webp .seccion-contactanos{
+    background-image: url('/build/img/encuentra.webp');
+}
+
+.seccion-contactanos{
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+.contenido-contactanos{
+    text-align: center;
+    padding: v.$separacion 0;
+    h2, p{
+        color: v.$blanco;
+    }
+
+    h2{
+        font-weight: v.$black;
+        font-weight: 4rem;
+    }
+}
