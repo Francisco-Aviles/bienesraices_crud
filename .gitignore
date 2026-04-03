@@ -1,0 +1,20 @@
+# Dependencias
+/vendor
+/node_modules
+
+# Imágenes subidas por usuarios
+/public/imagenes
+
+# Configuración con credenciales
+/includes/config/config.php
+/includes/config/mail.php
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# CSS y JS compilados por Gulp (opcional, depende si quieres subirlos)
+/public/build
+
+#Otros archivos
+/pasos.txt
