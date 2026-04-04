@@ -26,7 +26,9 @@ class Router {
         $rutasProtegidas = ['/admin', '/propiedades/crear', '/propiedades/actualizar', '/propiedades/eliminar', '/vendedores/crear', '/vendedores/actualizar', '/vendedores/eliminar'];
 
         //Sino existe significa que se encuentra en la raiz por eso se agrega el '/'
-        $urlActual = $_SERVER['PATH_INFO'] ?? '/';
+        // $urlActual = $_SERVER['PATH_INFO'] ?? '/';
+        // ✅ Cambia PATH_INFO por REQUEST_URI
+        $urlActual = strtok($_SERVER['REQUEST_URI'], '?') ?? '/';
         $metodo = $_SERVER['REQUEST_METHOD'];
 
         //Comparamos el tipo de metodo para obtener la funcion de la ruta
