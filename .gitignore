@@ -14,7 +14,7 @@
 Thumbs.db
 
 # CSS y JS compilados por Gulp (opcional, depende si quieres subirlos)
-/public/build
+#/public/build
 
 #Otros archivos
 /pasos.txt
